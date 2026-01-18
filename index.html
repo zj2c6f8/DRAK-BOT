@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DTZ BOT HUB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 5px;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      opacity: 0.85;
+    }
+
+    .bot-section {
+      padding: 30px 15px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .bot-section h2 {
+      text-align: center;
+      margin-bottom: 15px;
+      font-size: 1.6rem;
+    }
+
+    /* SEARCH BAR */
+    .search-bar {
+      width: 100%;
+      max-width: 400px;
+      display: block;
+      margin: 0 auto 25px auto;
+      padding: 12px 18px;
+      border-radius: 25px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+      background: rgba(255,255,255,0.95);
+    }
+
+    .bot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .bot-card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .bot-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    .bot-card img {
+      width: 90px;
+      height: 90px;
+      margin-bottom: 10px;
+    }
+
+    .bot-card h3 {
+      margin-bottom: 12px;
+      font-size: 1.1rem;
+    }
+
+    .bot-btn {
+      display: inline-block;
+      padding: 8px 18px;
+      background: #00c6ff;
+      color: #000;
+      text-decoration: none;
+      border-radius: 20px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .bot-btn:hover {
+      background: #00ffd5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>DTZ BOT HUB</h1>
+    <p>POWERD BY SITHUWA</p>
+  </header>
+
+  <div class="bot-section">
+    <h2>🤖 DTZ Bot Collection</h2>
+
+    <!-- SEARCH BAR -->
+    <input type="text" id="searchInput" class="search-bar"
+           placeholder="🔍 Search Bot..." onkeyup="searchBots()">
+
+    <div class="bot-grid">
+
+      <div class="bot-card">
+        <img src="https://i.ibb.co/7vGxJ9g/bot.png">
+        <h3>Sula MD</h3>
+        <a href="https://web.sula-md.site/minibot.html" target="_blank" class="bot-btn">View Bot</a>
+      </div>
+
+      <div class="bot-card">
+        <img src="https://i.ibb.co/7vGxJ9g/bot.png">
+        <h3>Rashu MD</h3>
+        <a href="https://two-bot-mini-rashu-4613fb8a471b.herokuapp.com/" target="_blank" class="bot-btn">View Bot</a>
+      </div>
+
+      <div class="bot-card">
+        <img src="https://i.ibb.co/7vGxJ9g/bot.png">
+        <h3>Seya MD</h3>
+        <a href="https://wa.me/947XXXXXXXX" target="_blank" class="bot-btn">View Bot</a>
+      </div>
+
+      <div class="bot-card">
+        <img src="https://i.ibb.co/7vGxJ9g/bot.png">
+        <h3>Nadi MD</h3>
+        <a href="https://wa.me/947XXXXXXXX" target="_blank" class="bot-btn">View Bot</a>
+      </div>
+
+      <div class="bot-card">
+        <img src="https://i.ibb.co/7vGxJ9g/bot.png">
+        <h3>Queen Imalsha MD</h3>
+        <a href="https://wa.me/947XXXXXXXX" target="_blank" class="bot-btn">View Bot</a>
+      </div>
+
+      <div class="bot-card">
+        <img src="https://i.ibb.co/7vGxJ9g/bot.png">
+        <h3>Jani MD</h3>
+        <a href="https://queen-seya-xmd-official-site.vercel.app/" target="_blank" class="bot-btn">View Bot</a>
+      </div>
+
+      <div class="bot-card">
+        <img src="https://i.ibb.co/7vGxJ9g/bot.png">
+        <h3>Piko MD</h3>
+        <a href="#" class="bot-btn">View Bot</a>
+      </div>
+
+      <div class="bot-card">
+        <img src="https://i.ibb.co/7vGxJ9g/bot.png">
+        <h3>Nuro MD</h3>
+        <a href="https://wa.me/947XXXXXXXX" target="_blank" class="bot-btn">View Bot</a>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    © 2026 DTZ BOT HUB | POWERD BY SITHUWA
+  </footer>
+
+  <!-- SEARCH SCRIPT -->
+  <script>
+    function searchBots() {
+      let input = document.getElementById("searchInput").value.toLowerCase();
+      let cards = document.getElementsByClassName("bot-card");
+
+      for (let i = 0; i < cards.length; i++) {
+        let name = cards[i].getElementsByTagName("h3")[0].innerText.toLowerCase();
+
+        if (name.includes(input)) {
+          cards[i].style.display = "block";
+        } else {
+          cards[i].style.display = "none";
+        }
+      }
+    }
+  </script>
+
+</body>
+</html>
